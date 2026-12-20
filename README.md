@@ -14,6 +14,7 @@ A modular desk built arround slotted rails, connection rings and magnetized shel
 | Accesories  | Rest of modules  | CAD/Supports/   | All sort of modules with different aims but most connected through the rails in the base shelves |
 
 ## Screenshot
+<img width="1006" height="597" alt="Captura de pantalla 2026-12-20 103222" src="https://github.com/user-attachments/assets/7962c8a0-c290-43ca-9820-d863c915e7f5" />
 
 ## License 
 This project is under the MIT License.
